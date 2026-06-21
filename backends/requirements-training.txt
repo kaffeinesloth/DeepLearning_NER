@@ -6,5 +6,6 @@ seqeval
 jupyterlab
 ipywidgets
 matplotlib
+networkx
 seaborn
 pandas
