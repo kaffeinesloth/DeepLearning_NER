@@ -1,0 +1,10 @@
+-r requirements.txt
+datasets
+accelerate
+evaluate
+seqeval
+jupyterlab
+ipywidgets
+matplotlib
+seaborn
+pandas
